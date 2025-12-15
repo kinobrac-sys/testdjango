@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+<div> Посты</div>
+{% block content %}
+
+{% for Blogs in blogs %}
+    <div>
+        <h1> </h1>
+        <h2>Назва посту {{ Blogs.title }}</h2>
+        <p>Контент постурт {{ Blogs.content }}</p>
+        
+    </div>
+{% endfor %}
+
+
+
+{% endblock %}
